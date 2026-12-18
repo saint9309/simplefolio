@@ -1,9 +1,11 @@
+> **Template reference.** This is a fork of [cobiwave/simplefolio](https://github.com/cobiwave/simplefolio), not my own portfolio. For my work, see [Santiago Chiavellini’s projects](https://github.com/saint9309).
+
 # Simplefolio ⚡️ [![GitHub](https://img.shields.io/github/license/cobidev/simplefolio?color=blue)](https://github.com/cobidev/simplefolio/blob/master/LICENSE.md) ![GitHub stars](https://img.shields.io/github/stars/cobidev/simplefolio) ![GitHub forks](https://img.shields.io/github/forks/cobidev/simplefolio)
 
 ## A minimal portfolio template for Developers!
 
 <h2 align="center">
-  <img src="https://github.com/cobidev/gatsby-simplefolio/blob/master/examples/example.gif" alt="Simplefolio" width="600px" />
+  <img src="examples/example.gif" alt="Simplefolio" width="600px" />
   <br>
 </h2>
 
@@ -24,7 +26,7 @@
 ⚡️ Optimized with Webpack\
 ⚡️ Well organized documentation
 
-To view a demo example, **[click here](https://simplfolio.netlify.com/)**\
+View the [example screenshot](examples/example.png) from this version.\
 To view a live example, **[click here](https://cobidev.com/)**
 
 ---
